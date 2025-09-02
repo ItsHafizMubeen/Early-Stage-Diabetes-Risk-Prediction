@@ -1,0 +1,87 @@
+Literature paragraph#1:
+Ghosh et al. (2021) aimed to improve early-stage diabetes prediction using machine learning. They applied RF, SVM, AdaBoost, and Gradient Boosting on the Pima Indians dataset with MRMR feature selection and 10-fold cross-validation. Random Forest achieved the highest accuracy of 99.35%. The study shows ML's potential in early diabetes detection, though it is limited by the use of a single dataset
+
+
+Literature paragraph#2:
+Ergün and İlhan (2021) explored early-stage diabetes prediction using eight machine learning methods on a dataset of 520 individuals with 16 features. Models were evaluated using 5-fold cross-validation, with the 1D Convolutional Neural Network achieving the best results—99.04% accuracy and 99.31% F1-score. The study shows that early diagnosis is possible through non-invasive data-driven methods. It highlights the potential of deep learning in healthcare, though real-world clinical testing remains a limitation.
+
+
+Literature paragraph#3:
+Jaiswal, Negi, and Pal (2021) reviewed machine learning (ML) techniques like ANN, SVM, and hybrid models for early diabetes prediction, highlighting their use of datasets such as Pima Indians Diabetes Database (PIDD). They found that hybrid approaches (e.g., SVM + ANN) achieved >95% accuracy but noted limitations due to single-dataset validation and lack of global applicability. The study emphasized the potential of ML in early diagnosis while critiquing the absence of multi-population testing. It concluded that integrating diverse datasets and advanced algorithms (e.g., deep learning) could improve prediction reliability, though current models remain constrained by narrow validation scopes.
+ 
+
+
+Literature paragraph#4:
+Ali et al. (2023) proposed a fine-tuned Random Forest with Best Parameters (RFWBP) model to enhance early-stage diabetes prediction. Using the Pima Indian Diabetes dataset, they applied data preprocessing, feature engineering, and k-fold cross-validation. Their model achieved a high accuracy of 95.83%, outperforming traditional classifiers. The study highlights the effectiveness of parameter tuning and feature selection. While the methodology is robust, its limitation lies in relying on a single dataset
+ 
+
+Literature paragraph#5:
+Harnal et al. (2023) aimed to predict early-stage diabetes using eight machine learning models on a dataset of 520 patients with 17 key health indicators. The study found that the Extra Tree Classifier (ETC) achieved the highest accuracy (98.55%), making it the most effective for early diagnosis. Performance was evaluated using metrics like accuracy, sensitivity, and F1-score. The research highlights the potential of ML in medical prediction, though its reliance on a limited dataset may affect broader applicability.
+
+
+Literature paragraph#6:
+Dagliati et al. (2018) used machine learning to predict diabetes complications from electronic health records of nearly 1,000 patients. They tested models like Logistic Regression, Random Forest, and SVM to forecast retinopathy, neuropathy, and nephropathy within 3 to 7 years. Logistic Regression with class balancing performed best for clinical use, reaching an AUC of 0.838 and offering easy interpretation through nomograms. A limitation was missing data at diagnosis, affecting some predictions.
+
+
+Literature paragraph#7:
+Abdulhadi and Al-Mousa (2021) aimed to predict early-stage type 2 diabetes in females using machine learning techniques. They applied classifiers like Logistic Regression, SVM, and Random Forest on the Pima Indians dataset after preprocessing. The Random Forest model achieved the highest accuracy of 82%. Their findings support the role of ML in aiding early diagnosis. However, the dataset's limitation to a specific demographic reduces generalizability. The study remains valuable for advancing data-driven diabetes prediction.
+
+
+Literature paragraph#8:
+Ferdousi et al. (2021) developed a machine learning-based Health CPS framework for early-stage diabetes risk prediction. They used a verified clinical dataset for training and dynamically generated IoT sensor data for testing. Among various ML algorithms, RandomTree and RandomForest achieved up to 94% accuracy. The model minimized preprocessing through an epidemiological knowledge base. While the system shows strong precision and efficiency, reliance on simulated sensor data limits its real-world validation.
+
+ 
+Literature paragraph#9:
+Kumar et al. (2022) proposed a non-invasive machine learning model for early prediction of gestational diabetes in Singaporean women. Using the GUSTO cohort and CatBoost algorithm, the model achieved an AUC of 0.82 with just four early-pregnancy features like blood pressure and maternal age. It outperformed the UK NICE guidelines and showed the strength of population-specific AI models. However, reliance on older diagnostic criteria and a limited sample size may affect generalizability.
+
+ 
+Literature paragraph#10:
+Butt et al. (2021) proposed a machine learning-based method for early-stage diabetes classification and prediction using the PIMA Indian Diabetes dataset. They used classifiers like random forest, logistic regression, and multilayer perceptron (MLP), with MLP achieving 86.08% accuracy. For prediction, LSTM outperformed others with 87.26% accuracy. The study also presented a hypothetical IoT-based real-time monitoring system. While the model shows strong performance, its reliance on simulated environments limits practical validation.
+
+ 
+Literature paragraph#11:
+Patel et al. (2021) proposed an automated early-stage diabetes risk prediction model using machine learning on a UCI dataset of 520 patient records. They implemented Naïve Bayes, SVM, Random Forest, and Multilayer Perceptron, with Random Forest achieving top performance (precision, recall, F-measure = 0.975). Data was collected through validated questionnaires from a Bangladesh hospital. MLP also performed well with over 96% accuracy. While the study offers strong results, its small, region-specific dataset limits broader applicability.
+
+ 
+Literature paragraph#12:
+Ahmed et al. (2022) developed a fused machine learning model for early-stage diabetes prediction using SVM and ANN, combined through fuzzy logic. The study used the UCI dataset with a 70:30 train-test split and achieved a high accuracy of 94.87%. The fusion approach outperformed individual models and existing techniques. The authors concluded that integrating multiple ML algorithms enhances diagnostic accuracy. A key strength is the innovative fusion method, though the limited dataset size may affect broader applicability.
+
+ 
+Literature paragraph#13:
+Chan et al. (2021) developed KidneyIntelX™, a machine learning model (random forest) combining EHR data and biomarkers (TNFR1, TNFR2, KIM-1) to predict diabetic kidney disease (DKD) progression. Trained on 1,146 patients, it achieved an AUC of 0.77, outperforming clinical models (AUC=0.61) by stratifying patients into low- (10% progression risk), intermediate- (22%), and high-risk (61%) groups. The study demonstrated strong predictive power (NPV=90%, PPV=61%) but was limited by retrospective EHR biases. This approach enhances early DKD risk prediction for targeted interventions.
+
+
+ 
+Literature paragraph#14:
+Dritsas and Trigka (2023) used machine learning to predict cardiovascular disease risk based on data from 6,311 individuals with 10 clinical features. They addressed class imbalance using SMOTE and tested 10 ML models, finding that a Stacking ensemble (Random Forest + Naive Bayes) performed best (87.8% accuracy, 98.2% AUC). Blood pressure emerged as a key predictor. Despite missing data on salt intake and waist size, the study shows ML's promise for early CVD risk prediction.
+
+
+ 
+Literature paragraph#15:
+Chang et al. (2022) evaluated five machine learning classifiers—Decision Tree, Logistic Regression, Random Forest, K-Nearest Neighbor, and Naive Bayes—for early diabetes prediction using a public health dataset. Random Forest achieved the highest accuracy of 82.26%, with PCA and SMOTE improving performance. Key risk factors identified included BMI, age, and cholesterol. The study emphasizes the potential of ML in early diagnosis and intervention. However, limitations due to dataset imbalance were noted, and future research on ensemble models and federated learning was recommended.
+
+
+ 
+Literature paragraph#16:
+Verma, Singh, and Prasad (2022) developed a hybrid model combining IoT and machine learning for early diabetes prediction. Using LoRa-enabled sensors and the HEADR algorithm, data was collected and analyzed with classifiers like gradient boosting and random forest, with gradient boosting achieving 96.48% accuracy. The system allows real-time monitoring, making it useful for remote patients. While the model is scalable and effective, real-time hospital deployment was not tested.
+
+
+ 
+Literature paragraph#17:
+Mohammad Atif et al. (2023) evaluated ten machine learning algorithms for early-stage diabetes prediction using a dataset of 520 instances. Gradient Boosting achieved the highest accuracy of 97.2%, followed by Random Forest and Adaboost. The study highlights the effectiveness of ensemble models in medical diagnosis. Although results were promising, the limited dataset may affect generalizability. Overall, the research supports the use of ML in diabetes prediction.
+
+
+ 
+Literature paragraph#18:
+Pratiwi (2024) compared twelve machine learning algorithms for predicting early-stage diabetes risk using 16 health-related features from a public Kaggle dataset. Hyperparameter tuning was applied to optimize model performance, with LightGBM achieving the highest accuracy (96.92%) and logistic regression and naïve Bayes performing the lowest (89.23%). The study demonstrates the effectiveness of ML in identifying at-risk individuals and supports targeted healthcare. While the broad algorithm comparison is a strength, reliance on a single dataset may limit generalizability.
+
+
+ 
+Literature paragraph#19:
+Kumar et al. (2022) developed a machine learning model using the CatBoost algorithm to predict Gestational Diabetes Mellitus (GDM) in Asian women, based on data from Singapore’s GUSTO cohort. Using SHAP, key non-invasive risk factors were identified, such as blood pressure, age, ethnicity, and GDM history. The model achieved an AUC of 0.82, outperforming the UK NICE guidelines (AUC: 0.60), emphasizing the need for population-specific tools. While effective, the study was limited by cohort size and absence of preconception data. It highlights AI’s potential in early GDM risk assessment for diverse populations.
+
+ 
+ 
+Literature paragraph#20:
+Reddy and Mahesh (2021) introduced a hybrid ML model (KELM-HAFPSO) for predicting Type 2 Diabetes Mellitus, combining Kernel Extreme Learning Machine with a hybrid optimization algorithm. Using datasets from Pima Indians and Tamil Nadu, the model achieved 98.5% accuracy, outperforming traditional methods like SVM (77.4%). It effectively handled diverse risk factors such as BMI and HbA1c. While the model shows strong potential for clinical use, its reliance on retrospective data and limited external validation may impact generalizability. The study underscores AI's promise in long-term T2DM risk prediction.
+
